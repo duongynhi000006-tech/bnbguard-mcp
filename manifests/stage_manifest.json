@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "stage": "bnb_30k_bnbguard_clean_public_stage",
+  "project": "BNBGuard-MCP",
+  "version": "1.0.0",
+  "grantProgram": "BNB Chain Grants Program",
+  "portalUrl": "https://forms.monday.com/forms/0469580c0e412266a888526a38b114a0?r=euc1",
+  "askUsd": 30000,
+  "phase1OptionUsd": 15000,
+  "license": "MIT",
+  "targetGithubRepo": "https://github.com/duongynhi000006-tech/bnbguard-mcp",
+  "targetPagesUrl": "https://bnbguard-mcp.pages.dev",
+  "proposalPdfPath": "public/BNBGuard_BNBChain_30k_1Page_Proposal.pdf",
+  "proposalPdfBytes": 9717,
+  "proposalPdfSha256": "8652acaba9716f002102d4915ec160808762b3b77a29645693c5bd840d1e0fa7",
+  "rulesTotal": 36,
+  "vectorsCount": 18,
+  "outboundNetworkCalls": 0
+}

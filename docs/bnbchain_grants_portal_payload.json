@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "program": "BNB Chain Grants Program",
+  "program_url": "https://www.bnbchain.org/en/grants",
+  "portal_url": "https://forms.monday.com/forms/0469580c0e412266a888526a38b114a0?r=euc1",
+  "verified_at_vn": "2027-01-01 02:51+07:00 (VN)",
+  "ask_usd": 30000,
+  "phase1_option_usd": 15000,
+  "budget_breakdown_usd": {
+    "m1_core_ast_and_eip7702_ci_plugin": 15000,
+    "m2_greenfield_acl_and_github_action": 8000,
+    "m3_ecosystem_validation_and_v120_release": 7000
+  },
+  "live_dropdown_options_verified": {
+    "segment_of_your_project": [
+      "Social",
+      "Security",
+      "NFT / Marketplace",
+      "Other",
+      "Infrastructure/Tools",
+      "DeFi",
+      "Gaming",
+      "AI",
+      "DePIN",
+      "Meme"
+    ],
+    "which_dept_referred_your_project": [
+      "Binance Labs",
+      "BNBChain BD",
+      "N/A"
+    ]
+  },
+  "fields": {
+    "company_team_name": "BNBGuard-MCP (Nguyen Quang Huy -- Independent Open-Source Developer)",
+    "brief_company_description": "BNBGuard-MCP is an MIT-licensed, zero-dependency offline security verifier built specifically for the BNB Chain stack (BSC Mainnet chainId 56, opBNB chainId 204, and BNB Greenfield). It solves a growing engineering gap across BSC dApps, autonomous on-chain AI agents, and Greenfield storage pipelines: generic EVM linters miss BNB-specific hazards such as BSC Maxwell 0.75s / Lorentz 1.5s block-time drift (where legacy 3s 28800 blocks/day timelocks shrink by 4x), EIP-7702 wildcard chain_id=0 agent delegation replay across BSC and opBNB, BEP-322 zero-slippage MEV exposure, opBNB L2CrossDomainMessenger sender checks, and Greenfield 4+2 Reed-Solomon storage ACL leaks. Working v1.0.0 CLI, stateless MCP endpoint, and 18-vector suite are already live and verifiable offline.",
+    "segment_of_your_project": "Security",
+    "link_to_technical_docs_or_whitepaper": "https://bnbguard-mcp.pages.dev/BNBGuard_BNBChain_30k_1Page_Proposal.pdf",
+    "size_of_grant_usd": 30000,
+    "grant_project_summary": "We are building BNBGuard-MCP v1.0--v1.2, an open-source (MIT) offline CLI, CI/CD SARIF 2.1.0 security gate, and Model Context Protocol (MCP) verification suite for BNB Chain developers and AI coding agents. Working v1.0.0 ships today with zero runtime dependencies and 36 deterministic checks across four engines: (1) Pure Web-Standard Keccak-256, Yellow Paper RLP, EIP-55, and EIP-2 low-s verifier for EIP-7702 (0x05) autonomous agent delegations (AUTH-01..07); (2) EIP-712 domain-separator and BSC/opBNB cross-chain replay verifier (EIP712-01..06); (3) BNB Greenfield bucket/object ACL, 4+2 RS 6-SP redundancy, cross-chain mirror, and SHA-256 PieceHash auditor (GF-01..07); and (4) 16-rule BSC/opBNB Solidity static auditor (BNB-01..16) with comment-stripping (0 false positives) and OASIS SARIF 2.1.0 output. Code: https://github.com/duongynhi000006-tech/bnbguard-mcp | Live Demo: https://bnbguard-mcp.pages.dev",
+    "grant_project_milestones": "Total ask: $30,000 USD over 4 months (milestone-gated; we also gladly welcome a modular $15,000 USD 2-month Phase-1 pilot covering M1 standalone). Budget allocation: $24,000 engineering (400h @ $60/h), $3,500 independent external security review, $2,500 BSC/opBNB/Greenfield testnet CI fixtures and documentation ($0 travel, $0 marketing, 100% MIT open source). M1 (Months 1-2, $15,000 USD -- Phase-1 Pilot): Multi-file Solidity AST engine, Foundry/Hardhat plugin integration, EIP-7702 BSC/opBNB bytecode-hash verification adapter, and 60-vector benchmark suite. M2 (Month 3, $8,000 USD): BNB Greenfield CLI/SDK bucket-ACL pre-deploy guard, PieceHash integrity verifier, and zero-config GitHub Action emitting SARIF 2.1.0 for BNB Agent Studio and dApp repos. M3 (Month 4, $7,000 USD): Security validation against 25 public MIT/Apache BSC, opBNB, and Greenfield repos, upstream PR fixes, external review sign-off, and v1.2.0 MIT release.",
+    "ecosystem_benefit": "BNBGuard-MCP directly strengthens BNB Chain developer velocity and ecosystem safety across all three chains (BSC, opBNB, and BNB Greenfield) as a 100% free MIT public good. First, as BNB Chain scales autonomous on-chain agents and EIP-7702 smart EOA delegations, builders gain a drop-in pre-signing and CI verifier that enforces spending caps, 30-day session windows, selector allowlists, and chainId=56/204 replay isolation before funds move. Second, BSC builders upgrading legacy 3s contracts onto 0.75s Maxwell / 1.5s Lorentz block times get automated detection of block-count drift (BNB-06) and BEP-322 MEV sandwich hazards (BNB-08). Third, teams storing AI datasets or dApp state on BNB Greenfield get automated pre-deploy checks for public-read leaks, wildcard GRN destructive grants, and 6-SP 4+2 RS durability. Because BNBGuard-MCP exposes both a CLI and an MCP server, AI coding assistants used by BNB builders verify contracts locally with zero telemetry.",
+    "grant_project_innovation": "Three technical differentiators set BNBGuard-MCP apart: (1) Unified 3-Chain Offline Architecture -- one zero-dependency pure Web-Standard codebase verifies BSC Solidity, opBNB L2CrossDomainMessenger callbacks, EIP-7702 RLP/Keccak-256 agent delegations, and BNB Greenfield storage ACLs in both Node CLI and Cloudflare Pages Workers with zero external RPC or API calls; (2) BNB-Specific Protocol Semantics -- detects 0.75s Maxwell block-time drift (28800/day legacy assumptions shrinking timelocks 4x), EIP-7702 0x05 wildcard chain_id=0 replay across BSC 56 and opBNB 204, EIP-2 high-s malleability, and Greenfield 4+2 RS SP redundancy; (3) Native Model Context Protocol (MCP) + SARIF 2.1.0 Delivery -- works natively inside modern AI coding tools and GitHub Code Scanning so security verification happens continuously during development rather than only after costly post-hoc audits.",
+    "grant_project_competitive_landscape": "Existing EVM tools (Slither, Mythril, Aderyn, Foundry linters) are strong general-purpose Ethereum analyzers, while BNB Chain Red Alarm and BscScan focus on post-deployment runtime monitoring. None combine: (a) zero-dependency offline JavaScript/MCP execution usable directly inside AI coding assistants and airgapped CI without Python/Solc environment setup, (b) native EIP-7702 (0x05) agent-delegation RLP cryptographic hashing and spending-cap verification, (c) BSC 0.75s Maxwell block-time drift and opBNB cross-domain sender checks, and (d) BNB Greenfield bucket/object ACL and 4+2 RS SP redundancy auditing. BNBGuard-MCP complements Slither and Foundry cleanly via standard OASIS SARIF 2.1.0 output rather than replacing them.",
+    "background_of_your_team": "Solo independent open-source security engineer based in Hanoi, Vietnam (Nguyen Quang Huy). Focused on deterministic offline cryptographic verifiers, pure Web-Standard protocol parsers (Keccak-256, SHA-256, RLP, EIP-712, EIP-7702, SARIF 2.1.0), and zero-dependency CI/MCP developer tooling. Rather than pitching slides, we built and publicly verified the working BNBGuard-MCP v1.0.0 prototype (full source, 18 deterministic offline cryptographic unit vectors, live stateless MCP deployment, and comprehensive automated tests) prior to applying. All v1.0.0 shipped test vectors are honestly disclosed as deterministic offline unit fixtures, with live mainnet/testnet adapter work scoped transparently into M1-M3.",
+    "team_members_linkedins": "N/A -- Solo independent developer (no corporate team). Public open-source repository, live technical documentation, and verifiable code artifacts: https://github.com/duongynhi000006-tech/bnbguard-mcp and https://bnbguard-mcp.pages.dev",
+    "fundraising_history": "None ($0 raised; 100% self-funded independent open-source public good with no VC equity, no token sale, and no commercial paywall).",
+    "have_you_launched_a_token": "N",
+    "name_of_legal_entity": "Nguyen Quang Huy (Individual Independent Developer, Vietnam -- No Corporate Legal Entity)",
+    "your_tg_handle": "N/A (Primary contact email: duongynhi000005@gmail.com)",
+    "your_email_address": "duongynhi000005@gmail.com",
+    "which_dept_referred_your_project": "N/A",
+    "privacy_consent_checked": true
+  }
+}

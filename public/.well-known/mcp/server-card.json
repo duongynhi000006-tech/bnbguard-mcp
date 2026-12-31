@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "name": "bnbguard-mcp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Offline BNB Chain (BSC, opBNB & BNB Greenfield) EIP-7702 Agent Delegation, EIP-712, Greenfield Storage ACL & Smart-Contract Security Verifier",
+  "homepage": "https://bnbguard-mcp.pages.dev",
+  "repository": "https://github.com/duongynhi000006-tech/bnbguard-mcp",
+  "endpoints": {
+    "mcp": "https://bnbguard-mcp.pages.dev/mcp",
+    "health": "https://bnbguard-mcp.pages.dev/health",
+    "proposalPdf": "https://bnbguard-mcp.pages.dev/BNBGuard_BNBChain_30k_1Page_Proposal.pdf"
+  },
+  "transport": "streamable-http-stateless",
+  "outboundNetworkCalls": 0,
+  "tools": [
+    "verify_eip7702_agent_auth",
+    "verify_eip712_bnb_domain",
+    "audit_greenfield_policy",
+    "audit_bnb_contract",
+    "list_bnbguard_rules"
+  ]
+}

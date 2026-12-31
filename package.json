@@ -1,0 +1,25 @@
+{
+  "name": "bnbguard-mcp",
+  "version": "1.0.0",
+  "description": "Offline BNB Chain (BSC, opBNB & BNB Greenfield) EIP-7702 Agent Delegation, EIP-712, Storage ACL & Smart-Contract Security Verifier (CLI + MCP + Cloudflare Pages)",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nguyen Quang Huy <duongynhi000005@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/duongynhi000006-tech/bnbguard-mcp"
+  },
+  "homepage": "https://bnbguard-mcp.pages.dev",
+  "bin": {
+    "bnbguard-mcp": "bin/bnbguard-mcp.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/bnbguard_engine.test.mjs tests/bnbguard_cli_and_spec.test.mjs",
+    "verify": "node scripts/verify_bnbguard_integrity.mjs",
+    "build:pdf": "node scripts/build_proposal_pdf.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {}
+}

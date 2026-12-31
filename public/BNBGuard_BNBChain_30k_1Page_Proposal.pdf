@@ -1,0 +1,122 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 9066 >>
+stream
+0.043 0.055 0.067 rg 0.0 712.0 612.0 80.0 re f
+0.941 0.725 0.043 rg 0.0 787.0 612.0 5.0 re f
+0.941 0.725 0.043 rg 0.0 710.0 612.0 2.5 re f
+BT /F2 18 Tf 1.000 1.000 1.000 rg 1 0 0 1 36.0 761.0 Tm (BNBGuard-MCP v1.0.0 -- BNB Chain Grants Proposal) Tj ET
+BT /F1 9.5 Tf 0.941 0.725 0.043 rg 1 0 0 1 36.0 742.0 Tm (Offline BSC, opBNB & BNB Greenfield Security Verifier | EIP-7702 Agent Delegation | EIP-712 | SARIF 2.1.0) Tj ET
+BT /F1 8.2 Tf 0.820 0.850 0.890 rg 1 0 0 1 36.0 725.0 Tm (Applicant: Nguyen Quang Huy \(Vietnam, Solo OSS\) | Segment: Security | Ask: $30,000 USD / 4m \($15,000 2m Phase-1 Opt\) | MIT) Tj ET
+0.965 0.970 0.978 rg 36.0 650.0 128.0 48.0 re f
+0.941 0.725 0.043 rg 36.0 695.5 128.0 2.5 re f
+BT /F2 7.2 Tf 0.400 0.450 0.520 rg 1 0 0 1 44.0 683.0 Tm (GRANT ASK) Tj ET
+BT /F2 11.2 Tf 0.070 0.090 0.120 rg 1 0 0 1 44.0 668.0 Tm ($30,000 / 4m) Tj ET
+BT /F1 7.4 Tf 0.320 0.370 0.440 rg 1 0 0 1 44.0 656.0 Tm ($15k 2m Phase-1 Opt) Tj ET
+0.965 0.970 0.978 rg 173.3 650.0 128.0 48.0 re f
+0.941 0.725 0.043 rg 173.3 695.5 128.0 2.5 re f
+BT /F2 7.2 Tf 0.400 0.450 0.520 rg 1 0 0 1 181.3 683.0 Tm (RULES & VECTORS) Tj ET
+BT /F2 11.2 Tf 0.070 0.090 0.120 rg 1 0 0 1 181.3 668.0 Tm (36 Rules / 18 Vec) Tj ET
+BT /F1 7.4 Tf 0.320 0.370 0.440 rg 1 0 0 1 181.3 656.0 Tm (0 Runtime Deps \(MIT\)) Tj ET
+0.965 0.970 0.978 rg 310.6 650.0 128.0 48.0 re f
+0.941 0.725 0.043 rg 310.6 695.5 128.0 2.5 re f
+BT /F2 7.2 Tf 0.400 0.450 0.520 rg 1 0 0 1 318.6 683.0 Tm (3-CHAIN SCOPE) Tj ET
+BT /F2 11.2 Tf 0.070 0.090 0.120 rg 1 0 0 1 318.6 668.0 Tm (BSC + opBNB + GF) Tj ET
+BT /F1 7.4 Tf 0.320 0.370 0.440 rg 1 0 0 1 318.6 656.0 Tm (56 / 204 / Greenfield) Tj ET
+0.965 0.970 0.978 rg 447.9 650.0 128.0 48.0 re f
+0.941 0.725 0.043 rg 447.9 695.5 128.0 2.5 re f
+BT /F2 7.2 Tf 0.400 0.450 0.520 rg 1 0 0 1 455.9 683.0 Tm (EDGE & CI) Tj ET
+BT /F2 11.2 Tf 0.070 0.090 0.120 rg 1 0 0 1 455.9 668.0 Tm (CLI + MCP + SARIF) Tj ET
+BT /F1 7.4 Tf 0.320 0.370 0.440 rg 1 0 0 1 455.9 656.0 Tm (0 Telemetry / Offline) Tj ET
+BT /F2 10.5 Tf 0.070 0.090 0.120 rg 1 0 0 1 36.0 632.0 Tm (1. Problem Statement & BNB Chain Strategic Alignment) Tj ET
+1 w 0.941 0.725 0.043 RG 36.0 628.0 m 576.0 628.0 l S
+BT /F1 8.4 Tf 0.140 0.170 0.210 rg 1 0 0 1 36.0 615.0 Tm (BNB Chain developers across BSC \(chainId 56\), opBNB \(chainId 204\), and BNB Greenfield face protocol-specific) Tj ET
+BT /F1 8.4 Tf 0.140 0.170 0.210 rg 1 0 0 1 36.0 603.2 Tm (security hazards that generic Ethereum linters miss: legacy 3-second BSC block assumptions \(28,800 blocks/day\)) Tj ET
+BT /F1 8.4 Tf 0.140 0.170 0.210 rg 1 0 0 1 36.0 591.4 Tm (shrink timelocks 4x under 0.75s Maxwell / 1.5s Lorentz blocks; EIP-7702 autonomous on-chain agents risk wildcard) Tj ET
+BT /F1 8.4 Tf 0.140 0.170 0.210 rg 1 0 0 1 36.0 579.6 Tm (chain_id=0 cross-chain replay and unbounded approvals; opBNB cross-domain receivers drop xDomainMessageSender) Tj ET
+BT /F1 8.4 Tf 0.140 0.170 0.210 rg 1 0 0 1 36.0 567.8 Tm (checks; and Greenfield AI-agent buckets suffer public-read or <6-SP 4+2 Reed-Solomon durability leaks. BNBGuard-MCP) Tj ET
+BT /F1 8.4 Tf 0.140 0.170 0.210 rg 1 0 0 1 36.0 556.0 Tm (closes all four gaps offline inside CI pipelines and AI coding assistants.) Tj ET
+BT /F2 10.5 Tf 0.070 0.090 0.120 rg 1 0 0 1 36.0 540.2 Tm (2. Shipped v1.0.0 Working Architecture \(Zero Dependencies, Live Demo & Open-Source Code\)) Tj ET
+1 w 0.941 0.725 0.043 RG 36.0 536.2 m 576.0 536.2 l S
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 523.2 Tm (- Pure Web-Standard Crypto \(lib/bnbguard_crypto.mjs\): 24-round FIPS 202 Keccak-256, Yellow Paper RLP, FIPS 180-4) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 512.3 Tm (  SHA-256 & 0x00/0x01 Merkle roots, EIP-55 checksums, 4-byte ABI selectors, EIP-712 digests, and EIP-2 low-s) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 501.4 Tm (  canonical bounds \(zero Node runtime globals\).) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 488.5 Tm (- EIP-7702 Agent Delegation & EIP-712 Verifier \(AUTH-01..07, EIP712-01..06\): Hashes 0x05 || RLP\([chainId,) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 477.6 Tm (  delegatee, nonce]\), enforces BNB chainId binding \(56/204/97/5611\), delegatee code-hash pinning, BNB spending) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 466.7 Tm (  caps, <=30d session windows, selector allowlists, and BSC-vs-opBNB replay isolation.) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 453.8 Tm (- BNB Greenfield ACL & Redundancy Auditor \(GF-01..07\): Detects VISIBILITY_TYPE_PUBLIC_READ on private AI-agent) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 442.9 Tm (  weights/PII, wildcard GRN destructive actions, missing expirations, <6 secondary SP 4+2 RS durability, invalid) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 432.0 Tm (  mirror chainId/relay fee, and SHA-256 PieceHash integrity pins.) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 419.1 Tm (- 16-Rule BSC/opBNB Solidity Static Auditor \(BNB-01..16\) + SARIF 2.1.0 + Stateless MCP: Comment-stripped \(0) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 408.2 Tm (  false positives\) detector for Maxwell 0.75s drift, BEP-322 MEV zero-slippage, spot getReserves\(\), opBNB) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 397.3 Tm (  L2CrossDomainMessenger, UUPS upgrade hooks, and 5 stateless Cloudflare Pages MCP tools.) Tj ET
+BT /F2 10.5 Tf 0.070 0.090 0.120 rg 1 0 0 1 36.0 382.4 Tm (3. Milestone Roadmap & Transparent Budget \($30,000 USD / 4 Months | $15,000 Phase-1 Pilot\)) Tj ET
+1 w 0.941 0.725 0.043 RG 36.0 378.4 m 576.0 378.4 l S
+0.080 0.100 0.130 rg 36.0 361.4 540.0 17.0 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 42.0 366.9 Tm (Milestone) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 105.0 366.9 Tm (Window) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 170.0 366.9 Tm (Verifiable Open-Source Deliverables \(MIT\)) Tj ET
+BT /F2 8 Tf 0.941 0.725 0.043 rg 1 0 0 1 522.0 366.9 Tm (Budget) Tj ET
+0.985 0.987 0.990 rg 36.0 344.4 540.0 16.0 re f
+BT /F1 7.8 Tf 0.070 0.090 0.120 rg 1 0 0 1 42.0 349.4 Tm (M1 \(Pilot\)) Tj ET
+BT /F1 7.8 Tf 0.180 0.210 0.260 rg 1 0 0 1 105.0 349.4 Tm (Months 1-2) Tj ET
+BT /F1 7.5 Tf 0.120 0.150 0.190 rg 1 0 0 1 170.0 349.4 Tm (Multi-file Solidity AST engine, Foundry/Hardhat plugins, EIP-7702 RPC adapter, 60 vectors) Tj ET
+BT /F2 8 Tf 0.070 0.090 0.120 rg 1 0 0 1 522.0 349.4 Tm ($15,000) Tj ET
+0.965 0.970 0.978 rg 36.0 328.4 540.0 16.0 re f
+BT /F1 7.8 Tf 0.070 0.090 0.120 rg 1 0 0 1 42.0 333.4 Tm (M2) Tj ET
+BT /F1 7.8 Tf 0.180 0.210 0.260 rg 1 0 0 1 105.0 333.4 Tm (Month 3) Tj ET
+BT /F1 7.5 Tf 0.120 0.150 0.190 rg 1 0 0 1 170.0 333.4 Tm (BNB Greenfield CLI/SDK bucket-ACL guard, PieceHash check, GitHub Action SARIF 2.1.0) Tj ET
+BT /F2 8 Tf 0.070 0.090 0.120 rg 1 0 0 1 522.0 333.4 Tm ($8,000) Tj ET
+0.985 0.987 0.990 rg 36.0 312.4 540.0 16.0 re f
+BT /F1 7.8 Tf 0.070 0.090 0.120 rg 1 0 0 1 42.0 317.4 Tm (M3) Tj ET
+BT /F1 7.8 Tf 0.180 0.210 0.260 rg 1 0 0 1 105.0 317.4 Tm (Month 4) Tj ET
+BT /F1 7.5 Tf 0.120 0.150 0.190 rg 1 0 0 1 170.0 317.4 Tm (Audit 25 public BSC/opBNB/Greenfield repos, upstream PRs, external review, v1.2 MIT) Tj ET
+BT /F2 8 Tf 0.070 0.090 0.120 rg 1 0 0 1 522.0 317.4 Tm ($7,000) Tj ET
+0.955 0.935 0.870 rg 36.0 296.4 540.0 16.0 re f
+BT /F2 7.8 Tf 0.070 0.090 0.120 rg 1 0 0 1 42.0 301.4 Tm (TOTAL) Tj ET
+BT /F2 7.8 Tf 0.180 0.210 0.260 rg 1 0 0 1 105.0 301.4 Tm (4 Months) Tj ET
+BT /F2 7.5 Tf 0.120 0.150 0.190 rg 1 0 0 1 170.0 301.4 Tm (Eng $24,000 \(400h @ $60/h\) | Security Review $3,500 | Testnet CI/Docs $2,500 \($0 travel\)) Tj ET
+BT /F2 8 Tf 0.070 0.090 0.120 rg 1 0 0 1 522.0 301.4 Tm ($30,000) Tj ET
+BT /F2 10.5 Tf 0.070 0.090 0.120 rg 1 0 0 1 36.0 274.4 Tm (4. Verification Links, Honest Scope Disclosure & Contact) Tj ET
+1 w 0.941 0.725 0.043 RG 36.0 270.4 m 576.0 270.4 l S
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 257.4 Tm (- Source Code \(MIT\): https://github.com/duongynhi000006-tech/bnbguard-mcp \(zero runtime deps; offline) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 246.5 Tm (  reproducible tests\)) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 233.6 Tm (- Live Edge Demo & MCP: https://bnbguard-mcp.pages.dev | GET /health | POST /mcp |) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 222.7 Tm (  /.well-known/mcp/server-card.json) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 209.8 Tm (- Provenance Disclosure: All 18 vectors shipped in v1.0.0 are deterministic offline cryptographic unit fixtures) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 198.9 Tm (  \(not live mainnet txs\).) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 186.0 Tm (- Applicant & Contact: Nguyen Quang Huy \(Solo Independent Developer, Hanoi, Vietnam\) | duongynhi000005@gmail.com) Tj ET
+BT /F1 8.2 Tf 0.140 0.170 0.210 rg 1 0 0 1 40.0 175.1 Tm (  | $0 token) Tj ET
+0.8 w 0.820 0.850 0.890 RG 36.0 46.0 m 576.0 46.0 l S
+BT /F1 7.4 Tf 0.420 0.470 0.540 rg 1 0 0 1 36.0 33.0 Tm (BNBGuard-MCP v1.0.0 | BNB Chain Grants Program Proposal | 100% Open Source \(MIT\) | Page 1 of 1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+9513
+%%EOF

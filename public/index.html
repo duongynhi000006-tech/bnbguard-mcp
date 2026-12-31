@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BNBGuard-MCP v1.0.0 -- Offline BNB Chain Security Verifier</title>
+  <style>
+    :root { --bg: #0b0e11; --panel: #181a20; --gold: #f0b90b; --text: #eaecef; --muted: #848e9c; --line: #2b3139; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+    main { max-width: 920px; margin: 0 auto; padding: 40px 20px 64px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; background: #2b2410; color: var(--gold); border: 1px solid #594711; letter-spacing: 0.04em; }
+    h1 { font-size: 34px; margin: 14px 0 8px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 24px 0; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; }
+    .card h2 { font-size: 16px; margin: 0 0 8px; color: var(--gold); }
+    .card p { margin: 0; font-size: 14px; color: var(--text); }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0; }
+    a.btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; background: var(--gold); color: #0b0e11; }
+    a.btn.sec { background: var(--panel); color: var(--text); border: 1px solid var(--line); }
+    pre { background: #111418; border: 1px solid var(--line); border-radius: 8px; padding: 14px; overflow-x: auto; font-size: 13px; color: #d1d5db; }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">MIT OPEN SOURCE | 0 RUNTIME DEPS | 100% OFFLINE</span>
+    <h1>BNBGuard-MCP v1.0.0</h1>
+    <p class="lead">Deterministic offline cryptographic, EIP-7702 autonomous-agent delegation, EIP-712 cross-chain replay, BNB Greenfield storage ACL, and BSC/opBNB smart-contract security verifier.</p>
+
+    <div class="links">
+      <a class="btn" href="/BNBGuard_BNBChain_30k_1Page_Proposal.pdf">1-Page Grant Proposal PDF</a>
+      <a class="btn sec" href="/health">GET /health</a>
+      <a class="btn sec" href="/.well-known/mcp/server-card.json">MCP Server Card</a>
+      <a class="btn sec" href="https://github.com/duongynhi000006-tech/bnbguard-mcp">GitHub Repository</a>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Pure-JS Keccak-256 &amp; RLP</h2>
+        <p>Full 24-round FIPS 202 Keccak-f[1600], canonical Yellow Paper RLP, EIP-55 checksums, EIP-2 low-s bounds, and SHA-256 Merkle roots with zero external dependencies.</p>
+      </div>
+      <div class="card">
+        <h2>EIP-7702 Agent Delegation</h2>
+        <p>Hashes 0x05 || RLP([chainId, delegatee, nonce]) tuples and audits AUTH-01..07: wildcard chain_id=0 replay, code-hash pins, spending caps, 30d expiry, and selector allowlists.</p>
+      </div>
+      <div class="card">
+        <h2>BNB Greenfield ACL &amp; Redundancy</h2>
+        <p>Verifies GF-01..07: private AI-agent bucket visibility, wildcard GRN destructive grants, 4+2 Reed-Solomon 6-SP durability, BSC/opBNB mirror config, and PieceHash pins.</p>
+      </div>
+      <div class="card">
+        <h2>BSC / opBNB Static Auditor</h2>
+        <p>16 BNB-native rules (BNB-01..16) catching Maxwell 0.75s block-time drift (28800/day), BEP-322 MEV slippage, L2CrossDomainMessenger sender gaps, and SARIF 2.1.0 CI output.</p>
+      </div>
+    </div>
+
+    <pre>POST /mcp  (JSON-RPC 2.0 Stateless Model Context Protocol)
+Tools: verify_eip7702_agent_auth | verify_eip712_bnb_domain | audit_greenfield_policy | audit_bnb_contract | list_bnbguard_rules</pre>
+
+    <footer>
+      Built for the BNB Chain Grants Program (Security / Developer Tools &amp; Infrastructure) by Nguyen Quang Huy. All shipped vectors are deterministic offline cryptographic unit fixtures; zero telemetry and zero outbound network calls.
+    </footer>
+  </main>
+</body>
+</html>

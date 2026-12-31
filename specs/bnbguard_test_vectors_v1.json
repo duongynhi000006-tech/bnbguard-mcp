@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0.0",
+  "provenance": {
+    "synthetic_calibration_fixture": true,
+    "not_live_bsc_mainnet_tx": true,
+    "note": "Deterministic offline cryptographic unit fixtures for BNBGuard-MCP v1.0.0 open-source verification."
+  },
+  "count": 18,
+  "vectors": [
+    {
+      "id": "VEC-01",
+      "category": "keccak256",
+      "description": "Keccak-256 empty string (canonical Ethereum/BSC vector)",
+      "input": "",
+      "expected": "0xc5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470"
+    },
+    {
+      "id": "VEC-02",
+      "category": "keccak256",
+      "description": "Keccak-256 'abc' canonical vector",
+      "input": "abc",
+      "expected": "0x4e03657aea45a94fc7d47ba826c8d667c0d1e6e33a64a036ec44f58fa12d6c45"
+    },
+    {
+      "id": "VEC-03",
+      "category": "abi-selector",
+      "description": "BEP-20 transfer(address,uint256) 4-byte ABI selector",
+      "input": "transfer(address,uint256)",
+      "expected": "0xa9059cbb"
+    },
+    {
+      "id": "VEC-04",
+      "category": "abi-selector",
+      "description": "BEP-20 approve(address,uint256) 4-byte ABI selector",
+      "input": "approve(address,uint256)",
+      "expected": "0x095ea7b3"
+    },
+    {
+      "id": "VEC-05",
+      "category": "eip55",
+      "description": "Valid EIP-55 mixed-case checksum address passes",
+      "input": "0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed",
+      "expectedValid": true
+    },
+    {
+      "id": "VEC-06",
+      "category": "eip55",
+      "description": "Corrupted EIP-55 mixed-case checksum is rejected",
+      "input": "0x5aaeb6053F3E94C9b9A09f33669435E7Ef1BeAed",
+      "expectedValid": false
+    },
+    {
+      "id": "VEC-07",
+      "category": "rlp",
+      "description": "Canonical RLP encoding of EIP-7702 tuple [56, 20-byte addr, 7]",
+      "chainId": 56,
+      "delegatee": "0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed",
+      "nonce": 7,
+      "expectedMagic": "0x05"
+    },
+    {
+      "id": "VEC-08",
+      "category": "eip7702",
+      "description": "Hardened BSC (chainId=56) EIP-7702 autonomous agent auth scores 100",
+      "fixture": "HARDENED_EIP7702_AUTH",
+      "expectedOk": true,
+      "expectedScore": 100
+    },
+    {
+      "id": "VEC-09",
+      "category": "eip7702",
+      "description": "Vulnerable wildcard chain_id=0 EIP-7702 auth catches AUTH-01..AUTH-06",
+      "fixture": "VULNERABLE_EIP7702_AUTH",
+      "expectedOk": false,
+      "expectedMinFindings": 6
+    },
+    {
+      "id": "VEC-10",
+      "category": "eip7702",
+      "description": "Non-BNB chainId=1 EIP-7702 auth flags AUTH-07 network mismatch",
+      "chainId": 1,
+      "expectedRule": "AUTH-07"
+    },
+    {
+      "id": "VEC-11",
+      "category": "eip712",
+      "description": "Hardened BSC (chainId=56) EIP-712 domain & digest passes with score 100",
+      "fixture": "HARDENED_EIP712_BSC",
+      "expectedOk": true,
+      "expectedScore": 100
+    },
+    {
+      "id": "VEC-12",
+      "category": "eip712",
+      "description": "Vulnerable chainId=0 zero-verifyingContract EIP-712 flags EIP712-01,02,04,05",
+      "fixture": "VULNERABLE_EIP712_REPLAY",
+      "expectedOk": false,
+      "expectedMinFindings": 4
+    },
+    {
+      "id": "VEC-13",
+      "category": "eip712",
+      "description": "BSC (56) vs opBNB (204) EIP-712 domain separators are cryptographically distinct",
+      "chainA": 56,
+      "chainB": 204,
+      "expectedDistinct": true
+    },
+    {
+      "id": "VEC-14",
+      "category": "greenfield",
+      "description": "Hardened private encrypted Greenfield bucket (6 secondary SPs, BSC mirror) scores 100",
+      "fixture": "HARDENED_GREENFIELD_POLICY",
+      "expectedOk": true,
+      "expectedScore": 100
+    },
+    {
+      "id": "VEC-15",
+      "category": "greenfield",
+      "description": "Public-read wildcard unencrypted Greenfield bucket flags all 7 GF-01..GF-07 rules",
+      "fixture": "VULNERABLE_GREENFIELD_POLICY",
+      "expectedOk": false,
+      "expectedMinFindings": 7
+    },
+    {
+      "id": "VEC-16",
+      "category": "static-solidity",
+      "description": "Vulnerable BSC/opBNB contract triggers all 16 rules (BNB-01..BNB-16, score=0)",
+      "fixture": "VULNERABLE_BNB_CONTRACT",
+      "expectedFindings": 16,
+      "expectedScore": 0
+    },
+    {
+      "id": "VEC-17",
+      "category": "static-solidity",
+      "description": "Hardened BSC/opBNB contract triggers 0 findings (score=100)",
+      "fixture": "HARDENED_BNB_CONTRACT",
+      "expectedFindings": 0,
+      "expectedScore": 100
+    },
+    {
+      "id": "VEC-18",
+      "category": "static-solidity",
+      "description": "Polyglot // and /* */ comment-trap contract triggers 0 false positives (score=100)",
+      "fixture": "COMMENT_TRAP_BNB_CONTRACT",
+      "expectedFindings": 0,
+      "expectedScore": 100
+    }
+  ]
+}
